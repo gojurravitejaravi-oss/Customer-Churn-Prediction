@@ -2,7 +2,8 @@
 
 A Streamlit app that estimates whether a telecom customer is likely to leave.
 
-🔗 **Live Demo:** https://customer-churn-prediction-5ffgf4f7plvvnprbdkdnkz.streamlit.app/
+
+🔗 **Live Demo:** [Vercel](https://customer-churn-prediction-22yw-seven.vercel.app/) · [Streamlit](https://customer-churn-prediction-5ffgf4f7plvvnprbdkdnkz.streamlit.app/)
 
 ## 🧠 Model
 - Logistic Regression in a scikit-learn pipeline, with balanced class weights
